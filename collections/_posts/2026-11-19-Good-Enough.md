@@ -61,7 +61,7 @@ Models are (pre-)trained on 4 abdominal datasets. For in-domain experiments, the
 | CT-1K[^8]              |    1,000    |              4              |
 | AbdomenAtlas[^3] [^4]  |    5,200    |              9              |
 
-For pre-training experiments, models pre-trained on the above 4 datasets before being finetuned on 2 clean target datasets. The paper does not detail whether the evaluation was performed on the official hold-out tests sets, or using cross-validation on the public train sets.
+For pre-training experiments, models pre-trained on the above 4 datasets before being finetuned on 2 clean target datasets. The paper does not detail whether the evaluation was performed on the official hold-out test sets, or using cross-validation on the public train sets.
 
 | Dataset     |             Nb of cases            | Nb of anatomical structures |
 |-------------|:----------------------------------:|:---------------------------:|
@@ -112,7 +112,7 @@ From the finetuning results, the authors conclude that:
 
 # Editorial Comments
 
-- Four datasets are used (plus two for finetuning applications), but they all cover the same application of abdominal CTs. Thus, no results about whether the conclusions generalize to other modalities/applications.
+- Four datasets are used (plus two for finetuning applications), but they are all of the same modality (CT), and mostly focus on abdominal organs with one exception (SegTHOR on thoracic organs). Thus, there are no results to verify if the conclusions generalize to other modalities/applications, e.g., noisier modalities like ultrasound, where high-quality labels might help models learn more quickly to distinguish important signal from noise.
 - No statistics regarding inter- or intra-expert variability, to compare to pseudo-labels accuracy. While the improvements are statistically significant, it is not clear whether they are clinically significant.
     * E.g., in-domain evaluation seemed to show that models trained on nnU-Net pseudo-labels performed even better than models trained on original labels. nnU-Net accuracy being within inter/intra-expert variability could explain this otherwise puzzling result.
 - No comparison with self-supervised pre-training baselines, to investigate whether performance improvements come from pseudo-labels or just from having access to more raw data.
