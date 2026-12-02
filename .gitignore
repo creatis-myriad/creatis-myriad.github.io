@@ -19,3 +19,4 @@ package-lock.json
 
 # Ignore rbenv config
 .ruby-version
+.DS_Store
