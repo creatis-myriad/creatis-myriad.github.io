@@ -100,7 +100,7 @@ TotalSegmentator: 1,844 scans (1,228 CT, 616 MRI) from 10 institutions, yielding
 
 <div style="text-align:center">
 <img src="../images/sae-medical/fig4_sae.png" width=900></div>
-<p style="text-align: center;font-style:italic">Figure 4. SAE quality and performance recovery across 32 configurations per FM. (A–D) Reconstruction fidelity (R²), downstream ROC-AUC, alive features, and monosemanticity score vs. L0 sparsity. Blue : DINO, Orange : BioMedSparse, Gray : random baseline.</p>
+<p style="text-align: center;font-style:italic">Figure 4. SAE quality and performance recovery across 32 configurations per FM. (A–D) Reconstruction fidelity (R²), downstream ROC-AUC, alive features, and monosemanticity score vs. L0 sparsity. Blue : DINO, Orange : BiomedParse, Gray : random baseline.</p>
 
 **Reconstruction (R²).** R² ranges from 0.890 to 0.941 for BiomedParse and 0.649 to 0.841 for DINOv3, confirming high-fidelity reconstruction.
 
@@ -110,12 +110,12 @@ TotalSegmentator: 1,844 scans (1,228 CT, 616 MRI) from 10 institutions, yielding
 
 ## SAE Configuration Ranking
 
-Top-3 configurations per FM (ranked by combined monosemanticity and performance recovery score):
+Best configurations per FM (ranked by combined monosemanticity and performance recovery score):
 
 | Model | Dict Sizes | Top-K Values | #Mono | #Perf | 
 |---|---|---|---|---|
 | **BiomedParse** | **128, 512, 2048, 8192** | **20, 40, 80, 160** | 2/32 | 3/32 | 
-| **DINOv3** | **128, 512, 2048, 8192** | **5, 10, 20, 40** | 1/32 | 1/32 |
+| **DINOv3** | **128, 512, 2048, 8192** | **5, 10, 20, 40** | 1/32 | 11/32 |
 
 Progressive Top-K patterns with the largest dictionary family [128, 512, 2048, 8192] dominate. There is a **monosemanticity–performance trade-off**: DINOv3's optimal configuration leads in monosemanticity (rank 1) but ranks 11th in performance recovery.
 
