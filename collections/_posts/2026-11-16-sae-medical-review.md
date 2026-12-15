@@ -26,7 +26,7 @@ pdf: "https://arxiv.org/pdf/2603.23794"
 
 Vision Foundation Models achieve strong performance on medical imaging tasks (segmentation, classification, retrieval), but encode information in abstract, low-dimensional representations that clinicians cannot interrogate. This creates a fundamental misalignment between learned representations and the anatomical and clinical concepts that clinicians reason with.
 
-<div style="text-align:center"> <img src="../images/sae-medical/fig1_overview_concept.png" width=400></div> <p style="text-align: center;font-style:italic">Figure 1. Unwrap dense, polysemantic embedding where concepts overlay into a sparse, monosemantic, interpretable embedding.</p>
+<div style="text-align:center"> <img src="/collections/images/sae-medical/fig1_overview_concept.png" width=400></div> <p style="text-align: center;font-style:italic">Figure 1. Unwrap dense, polysemantic embedding where concepts overlay into a sparse, monosemantic, interpretable embedding.</p>
 
 **Mechanistic interpretability** aims to reverse-engineer model internals into human-understandable components. Sparse Autoencoders (SAEs), originally applied to LLMs[^7], decompose polysemantic activations into monosemantic features — each corresponding to a single coherent concept. A recent study applied SAEs to chest radiograph embeddings[^1], but was restricted to a single modality and a single FM with paired text supervision.
 
